@@ -6,6 +6,7 @@
 #define SYSTEM_PROGRAM_ENSEA_HELLO_H
 
 void Ensea_Hello();
+void display_prompt();
 
 
 #endif //SYSTEM_PROGRAM_ENSEA_HELLO_H

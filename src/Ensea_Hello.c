@@ -9,8 +9,13 @@
 #include <unistd.h>
 #include <string.h>
 
-#define write_welcome_ensea "$ ./enseash \nBienvenue dans le Shell ENSEA \nPour quitter, tapez 'exit'.\nenseash %"
+#define WRITE_WELCOME_ENSEA "$ ./enseash \nBienvenue dans le Shell ENSEA \nPour quitter, tapez 'exit'.\n"
+#define WRITE_SHELL_PREFIX "enseash %"
 
 void Ensea_Hello() {
-    write(STDOUT_FILENO, write_welcome_ensea, strlen(write_welcome_ensea));
+    write(STDOUT_FILENO, WRITE_WELCOME_ENSEA, strlen(WRITE_WELCOME_ENSEA));
+}
+
+void display_prompt() {
+    write(STDOUT_FILENO, WRITE_SHELL_PREFIX, strlen(WRITE_SHELL_PREFIX));
 }
